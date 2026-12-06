@@ -3,16 +3,16 @@
 A daily benchmark of SERP APIs and LLM scraping APIs: the success rate and response time of [cloro](https://cloro.dev/), Bright Data, Oxylabs, DataForSEO, SerpApi and SearchApi on the same prompts, over the last 30 days. It covers ChatGPT, Gemini, Google AI Mode, Bing AI Mode and Google Search. Bing AI Mode and SearchApi joined in November 2026, so their cells fill in once a pair has 1,000 attempts in the window. The tables refresh every day from [`data/benchmark.json`](data/benchmark.json).
 
 <!-- BEGIN window -->
-Window: 2026-11-05 to 2026-12-04 (30 days). Generated 2026-12-05.
+Window: 2026-11-06 to 2026-12-05 (30 days). Generated 2026-12-06.
 <!-- END window -->
 
 ## Which API is the most reliable on each engine?
 
 <!-- BEGIN leaders -->
 - **ChatGPT:** highest success rate SearchApi (100.0%), fastest SearchApi (17.6 s).
-- **Gemini:** highest success rate SearchApi (99.5%), fastest SearchApi (13.7 s).
-- **Google AI Mode:** highest success rate cloro (99.8%), fastest SerpApi (6.7 s).
-- **Bing AI Mode:** highest success rate cloro (99.0%), fastest SearchApi (22.9 s).
+- **Gemini:** highest success rate SearchApi (99.5%), fastest SearchApi (13.6 s).
+- **Google AI Mode:** highest success rate cloro (99.8%), fastest SerpApi (6.6 s).
+- **Bing AI Mode:** highest success rate cloro (99.1%), fastest SearchApi (23.3 s).
 - **Google Search:** highest success rate SearchApi (100.0%), fastest SerpApi (2.6 s).
 <!-- END leaders -->
 
@@ -23,10 +23,10 @@ Share of requests that returned a result, on the same full-sentence prompts for 
 <!-- BEGIN success -->
 | Engine | cloro | Bright Data | Oxylabs | DataForSEO | SerpApi | SearchApi |
 |---|---|---|---|---|---|---|
-| ChatGPT | 99.6% | 82.9% | 98.3% | 99.8% | – | 100.0% |
-| Gemini | 99.2% | 94.1% | 99.1% | 95.7% | – | 99.5% |
-| Google AI Mode | 99.8% | 81.2% | 98.4% | 98.7% | 99.4% | 99.3% |
-| Bing AI Mode | 99.0% | – | – | – | – | 96.7% |
+| ChatGPT | 99.6% | 83.1% | 98.4% | 99.7% | – | 100.0% |
+| Gemini | 99.2% | 93.6% | 99.2% | 95.8% | – | 99.5% |
+| Google AI Mode | 99.8% | 80.8% | 98.4% | 98.8% | 99.4% | 99.4% |
+| Bing AI Mode | 99.1% | – | – | – | – | 96.3% |
 <!-- END success -->
 
 ## How do the APIs compare on latency?
@@ -36,10 +36,10 @@ Mean seconds from request to result, over the successful calls. "n/a" means the 
 <!-- BEGIN latency -->
 | Engine | cloro | Bright Data | Oxylabs | DataForSEO | SerpApi | SearchApi |
 |---|---|---|---|---|---|---|
-| ChatGPT | 45.1 s | 103.4 s | 92.6 s | 24.9 s | – | 17.6 s |
-| Gemini | 42.3 s | 90.7 s | 31.5 s | 26.9 s | – | 13.7 s |
-| Google AI Mode | 14.3 s | 82.8 s | 28.1 s | 12.1 s | 6.7 s | 7.9 s |
-| Bing AI Mode | 32.3 s | – | – | – | – | 22.9 s |
+| ChatGPT | 44.7 s | 103.7 s | 91.0 s | 24.7 s | – | 17.6 s |
+| Gemini | 41.3 s | 92.4 s | 31.5 s | 26.9 s | – | 13.6 s |
+| Google AI Mode | 14.2 s | 84.0 s | 28.0 s | 12.2 s | 6.6 s | 7.9 s |
+| Bing AI Mode | 32.2 s | – | – | – | – | 23.3 s |
 <!-- END latency -->
 
 ## What success rate should you expect from a Google scraping API?
@@ -49,8 +49,8 @@ Short keywords and a plain request, the same keywords for every API.
 <!-- BEGIN search -->
 | Google Search | cloro | Bright Data | Oxylabs | DataForSEO | SerpApi | SearchApi |
 |---|---|---|---|---|---|---|
-| Success rate | 99.9% | – | 91.3% | 99.9% | 99.9% | 100.0% |
-| Mean latency | 5.4 s | – | 42.4 s | 7.7 s | 2.6 s | 3.9 s |
+| Success rate | 99.9% | – | 91.5% | 99.9% | 99.9% | 100.0% |
+| Mean latency | 5.3 s | – | 44.0 s | 7.8 s | 2.6 s | 3.8 s |
 <!-- END search -->
 
 ## Which SERP API returns the most of the Google results page?
@@ -60,18 +60,18 @@ Share of full-sentence questions sent to Google Search on which each API returne
 <!-- BEGIN features -->
 | Block | cloro | SerpApi |
 |---|---|---|
-| Returned a result | 98.6% | 89.7% |
-| Organic results | 98.6% | 89.7% |
-| People Also Ask | 86.7% | 76.2% |
-| AI Overview | 84.5% | 86.7% |
-| AI Overview sources | 70.2% | 74.1% |
-| AI Overview citation pills | 65.2% | 73.8% |
-| Related searches | 62.3% | 51.9% |
-| Local results | 8.7% | 9.4% |
-| Shopping cards | 4.9% | 4.5% |
-| Knowledge graph | 2.1% | 9.1% |
+| Returned a result | 98.6% | 89.1% |
+| Organic results | 98.6% | 89.1% |
+| People Also Ask | 86.8% | 76.2% |
+| AI Overview | 84.7% | 86.1% |
+| AI Overview sources | 70.2% | 73.3% |
+| AI Overview citation pills | 65.3% | 73.1% |
+| Related searches | 61.9% | 52.6% |
+| Local results | 8.8% | 9.3% |
+| Shopping cards | 4.9% | 4.4% |
+| Knowledge graph | 2.1% | 9.0% |
 
-Share of 12,679 cloro and 12,675 SerpApi responses that contain each block.
+Share of 12,665 cloro and 12,661 SerpApi responses that contain each block.
 <!-- END features -->
 
 ## How the benchmark works
