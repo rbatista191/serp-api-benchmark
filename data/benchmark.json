@@ -1,7 +1,6 @@
 {
-  "generatedAt": "2026-12-08T05:30:18.753Z",
+  "generatedAt": "2026-12-09T05:30:20.922Z",
   "days": [
-    "2026-11-08",
     "2026-11-09",
     "2026-11-10",
     "2026-11-11",
@@ -30,25 +29,20 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "pairs": [
     {
       "engine": "AIMODE",
       "provider": "brightdata",
       "attempts": 12552,
-      "successRatePct": 79.6,
+      "successRatePct": 79.1,
       "cloroAttempts": 12553,
       "cloroSuccessRatePct": 99.8,
-      "latencyS": 87.1,
-      "cloroLatencyS": 14,
+      "latencyS": 87.5,
+      "cloroLatencyS": 13.9,
       "daily": [
-        {
-          "pct": 96.2,
-          "cloroPct": 99.8,
-          "latencyS": 72,
-          "cloroLatencyS": 14.2
-        },
         {
           "pct": 90.5,
           "cloroPct": 100,
@@ -222,6 +216,12 @@
           "cloroPct": 100,
           "latencyS": 83,
           "cloroLatencyS": 11.3
+        },
+        {
+          "pct": 82.8,
+          "cloroPct": 100,
+          "latencyS": 80,
+          "cloroLatencyS": 11.9
         }
       ]
     },
@@ -229,18 +229,12 @@
       "engine": "CHATGPT",
       "provider": "brightdata",
       "attempts": 12561,
-      "successRatePct": 83.9,
+      "successRatePct": 84.3,
       "cloroAttempts": 12561,
       "cloroSuccessRatePct": 99.7,
-      "latencyS": 103.2,
-      "cloroLatencyS": 43.8,
+      "latencyS": 102.6,
+      "cloroLatencyS": 43.3,
       "daily": [
-        {
-          "pct": 81.6,
-          "cloroPct": 99,
-          "latencyS": 118.1,
-          "cloroLatencyS": 52.3
-        },
         {
           "pct": 80.4,
           "cloroPct": 99.3,
@@ -414,6 +408,12 @@
           "cloroPct": 100,
           "latencyS": 92.2,
           "cloroLatencyS": 38.1
+        },
+        {
+          "pct": 93.6,
+          "cloroPct": 100,
+          "latencyS": 99,
+          "cloroLatencyS": 36.3
         }
       ]
     },
@@ -421,18 +421,12 @@
       "engine": "GEMINI",
       "provider": "brightdata",
       "attempts": 12566,
-      "successRatePct": 92.7,
+      "successRatePct": 92.5,
       "cloroAttempts": 12566,
       "cloroSuccessRatePct": 99,
-      "latencyS": 96.6,
-      "cloroLatencyS": 41.5,
+      "latencyS": 98.3,
+      "cloroLatencyS": 41.4,
       "daily": [
-        {
-          "pct": 100,
-          "cloroPct": 100,
-          "latencyS": 67.2,
-          "cloroLatencyS": 22.9
-        },
         {
           "pct": 99.3,
           "cloroPct": 100,
@@ -606,6 +600,12 @@
           "cloroPct": 93.8,
           "latencyS": 118.9,
           "cloroLatencyS": 35.8
+        },
+        {
+          "pct": 95.5,
+          "cloroPct": 100,
+          "latencyS": 114.7,
+          "cloroLatencyS": 20.9
         }
       ]
     },
@@ -617,14 +617,8 @@
       "cloroAttempts": 12572,
       "cloroSuccessRatePct": 99.8,
       "latencyS": 27.8,
-      "cloroLatencyS": 14,
+      "cloroLatencyS": 13.9,
       "daily": [
-        {
-          "pct": 99,
-          "cloroPct": 99.8,
-          "latencyS": 24.7,
-          "cloroLatencyS": 14.2
-        },
         {
           "pct": 99.3,
           "cloroPct": 100,
@@ -798,6 +792,12 @@
           "cloroPct": 100,
           "latencyS": 24.3,
           "cloroLatencyS": 11.3
+        },
+        {
+          "pct": 97.9,
+          "cloroPct": 100,
+          "latencyS": 24.6,
+          "cloroLatencyS": 11.9
         }
       ]
     },
@@ -808,15 +808,9 @@
       "successRatePct": 98.4,
       "cloroAttempts": 12564,
       "cloroSuccessRatePct": 99.7,
-      "latencyS": 86.8,
-      "cloroLatencyS": 43.8,
+      "latencyS": 84.6,
+      "cloroLatencyS": 43.3,
       "daily": [
-        {
-          "pct": 99.8,
-          "cloroPct": 99,
-          "latencyS": 145.8,
-          "cloroLatencyS": 52.3
-        },
         {
           "pct": 99.8,
           "cloroPct": 99.3,
@@ -990,6 +984,12 @@
           "cloroPct": 100,
           "latencyS": 65.1,
           "cloroLatencyS": 38.1
+        },
+        {
+          "pct": 99.5,
+          "cloroPct": 100,
+          "latencyS": 78.2,
+          "cloroLatencyS": 36.3
         }
       ]
     },
@@ -1000,15 +1000,9 @@
       "successRatePct": 99.2,
       "cloroAttempts": 12574,
       "cloroSuccessRatePct": 99,
-      "latencyS": 31.5,
-      "cloroLatencyS": 41.5,
+      "latencyS": 31.3,
+      "cloroLatencyS": 41.4,
       "daily": [
-        {
-          "pct": 100,
-          "cloroPct": 100,
-          "latencyS": 34.4,
-          "cloroLatencyS": 22.9
-        },
         {
           "pct": 100,
           "cloroPct": 100,
@@ -1182,6 +1176,12 @@
           "cloroPct": 93.8,
           "latencyS": 34.1,
           "cloroLatencyS": 36
+        },
+        {
+          "pct": 99.3,
+          "cloroPct": 100,
+          "latencyS": 29.9,
+          "cloroLatencyS": 20.9
         }
       ]
     },
@@ -1189,18 +1189,12 @@
       "engine": "GOOGLE_KEYWORD",
       "provider": "oxylabs",
       "attempts": 3000,
-      "successRatePct": 92,
+      "successRatePct": 92.8,
       "cloroAttempts": 3000,
       "cloroSuccessRatePct": 99.9,
-      "latencyS": 45.2,
+      "latencyS": 45.7,
       "cloroLatencyS": 5.2,
       "daily": [
-        {
-          "pct": 68,
-          "cloroPct": 100,
-          "latencyS": 42.8,
-          "cloroLatencyS": 3.7
-        },
         {
           "pct": 63,
           "cloroPct": 100,
@@ -1374,6 +1368,12 @@
           "cloroPct": 100,
           "latencyS": 53.8,
           "cloroLatencyS": 3.9
+        },
+        {
+          "pct": 94,
+          "cloroPct": 100,
+          "latencyS": 56.6,
+          "cloroLatencyS": 4.5
         }
       ]
     },
@@ -1381,18 +1381,12 @@
       "engine": "AIMODE",
       "provider": "dataforseo",
       "attempts": 12572,
-      "successRatePct": 98.9,
+      "successRatePct": 99,
       "cloroAttempts": 12572,
       "cloroSuccessRatePct": 99.8,
-      "latencyS": 12.8,
-      "cloroLatencyS": 14,
+      "latencyS": 13.1,
+      "cloroLatencyS": 13.9,
       "daily": [
-        {
-          "pct": 95,
-          "cloroPct": 99.8,
-          "latencyS": 9.1,
-          "cloroLatencyS": 14.2
-        },
         {
           "pct": 98.3,
           "cloroPct": 100,
@@ -1566,20 +1560,25 @@
           "cloroPct": 100,
           "latencyS": 20.5,
           "cloroLatencyS": 11.3
+        },
+        {
+          "pct": 99.3,
+          "cloroPct": 100,
+          "latencyS": 19.2,
+          "cloroLatencyS": 11.9
         }
       ]
     },
     {
       "engine": "BING",
       "provider": "dataforseo",
-      "attempts": 6567,
-      "successRatePct": 75.9,
-      "cloroAttempts": 6568,
+      "attempts": 6986,
+      "successRatePct": 75.8,
+      "cloroAttempts": 6987,
       "cloroSuccessRatePct": 98.9,
       "latencyS": 8.2,
-      "cloroLatencyS": 5.4,
+      "cloroLatencyS": 5.3,
       "daily": [
-        null,
         null,
         null,
         null,
@@ -1688,6 +1687,12 @@
           "cloroPct": 94.3,
           "latencyS": 8.8,
           "cloroLatencyS": 4.4
+        },
+        {
+          "pct": 74.7,
+          "cloroPct": 100,
+          "latencyS": 8.1,
+          "cloroLatencyS": 4.3
         }
       ]
     },
@@ -1695,18 +1700,12 @@
       "engine": "CHATGPT",
       "provider": "dataforseo",
       "attempts": 12569,
-      "successRatePct": 99.8,
+      "successRatePct": 99.7,
       "cloroAttempts": 12569,
       "cloroSuccessRatePct": 99.7,
       "latencyS": 24.5,
-      "cloroLatencyS": 43.8,
+      "cloroLatencyS": 43.3,
       "daily": [
-        {
-          "pct": 100,
-          "cloroPct": 99,
-          "latencyS": 26,
-          "cloroLatencyS": 52.3
-        },
         {
           "pct": 100,
           "cloroPct": 99.3,
@@ -1880,6 +1879,12 @@
           "cloroPct": 100,
           "latencyS": 24.4,
           "cloroLatencyS": 38.1
+        },
+        {
+          "pct": 98.8,
+          "cloroPct": 100,
+          "latencyS": 26.4,
+          "cloroLatencyS": 36.3
         }
       ]
     },
@@ -1887,18 +1892,12 @@
       "engine": "GEMINI",
       "provider": "dataforseo",
       "attempts": 12575,
-      "successRatePct": 94.9,
+      "successRatePct": 94.7,
       "cloroAttempts": 12575,
       "cloroSuccessRatePct": 99,
-      "latencyS": 27.2,
-      "cloroLatencyS": 41.5,
+      "latencyS": 27.5,
+      "cloroLatencyS": 41.4,
       "daily": [
-        {
-          "pct": 100,
-          "cloroPct": 100,
-          "latencyS": 20.6,
-          "cloroLatencyS": 22.9
-        },
         {
           "pct": 99.8,
           "cloroPct": 100,
@@ -2072,6 +2071,12 @@
           "cloroPct": 93.8,
           "latencyS": 27.8,
           "cloroLatencyS": 36
+        },
+        {
+          "pct": 94,
+          "cloroPct": 100,
+          "latencyS": 31.3,
+          "cloroLatencyS": 20.9
         }
       ]
     },
@@ -2082,15 +2087,9 @@
       "successRatePct": 99.9,
       "cloroAttempts": 3000,
       "cloroSuccessRatePct": 99.9,
-      "latencyS": 8.4,
+      "latencyS": 8.7,
       "cloroLatencyS": 5.2,
       "daily": [
-        {
-          "pct": 100,
-          "cloroPct": 100,
-          "latencyS": 4.4,
-          "cloroLatencyS": 3.7
-        },
         {
           "pct": 100,
           "cloroPct": 100,
@@ -2264,6 +2263,12 @@
           "cloroPct": 100,
           "latencyS": 17.6,
           "cloroLatencyS": 3.9
+        },
+        {
+          "pct": 100,
+          "cloroPct": 100,
+          "latencyS": 14.2,
+          "cloroLatencyS": 4.5
         }
       ]
     },
@@ -2275,14 +2280,8 @@
       "cloroAttempts": 12571,
       "cloroSuccessRatePct": 99.8,
       "latencyS": 6.5,
-      "cloroLatencyS": 14,
+      "cloroLatencyS": 13.9,
       "daily": [
-        {
-          "pct": 100,
-          "cloroPct": 99.8,
-          "latencyS": 6.4,
-          "cloroLatencyS": 14.2
-        },
         {
           "pct": 100,
           "cloroPct": 100,
@@ -2456,20 +2455,25 @@
           "cloroPct": 100,
           "latencyS": 4.9,
           "cloroLatencyS": 11.3
+        },
+        {
+          "pct": 97.9,
+          "cloroPct": 100,
+          "latencyS": 5.1,
+          "cloroLatencyS": 11.9
         }
       ]
     },
     {
       "engine": "BING",
       "provider": "serpapi",
-      "attempts": 6567,
-      "successRatePct": 86.6,
-      "cloroAttempts": 6568,
+      "attempts": 6986,
+      "successRatePct": 86.5,
+      "cloroAttempts": 6987,
       "cloroSuccessRatePct": 98.9,
-      "latencyS": 13.5,
-      "cloroLatencyS": 5.4,
+      "latencyS": 13.7,
+      "cloroLatencyS": 5.3,
       "daily": [
-        null,
         null,
         null,
         null,
@@ -2578,6 +2582,12 @@
           "cloroPct": 94.3,
           "latencyS": 14.5,
           "cloroLatencyS": 4.4
+        },
+        {
+          "pct": 85,
+          "cloroPct": 100,
+          "latencyS": 17.9,
+          "cloroLatencyS": 4.3
         }
       ]
     },
@@ -2591,12 +2601,6 @@
       "latencyS": 2.5,
       "cloroLatencyS": 5.2,
       "daily": [
-        {
-          "pct": 100,
-          "cloroPct": 100,
-          "latencyS": 2.7,
-          "cloroLatencyS": 3.7
-        },
         {
           "pct": 100,
           "cloroPct": 100,
@@ -2770,6 +2774,12 @@
           "cloroPct": 100,
           "latencyS": 1.7,
           "cloroLatencyS": 3.9
+        },
+        {
+          "pct": 100,
+          "cloroPct": 100,
+          "latencyS": 1.8,
+          "cloroLatencyS": 4.5
         }
       ]
     },
@@ -2777,18 +2787,12 @@
       "engine": "AIMODE",
       "provider": "searchapi",
       "attempts": 12572,
-      "successRatePct": 99.4,
+      "successRatePct": 99.5,
       "cloroAttempts": 12572,
       "cloroSuccessRatePct": 99.8,
       "latencyS": 7.9,
-      "cloroLatencyS": 14,
+      "cloroLatencyS": 13.9,
       "daily": [
-        {
-          "pct": 96.4,
-          "cloroPct": 99.8,
-          "latencyS": 8,
-          "cloroLatencyS": 14.2
-        },
         {
           "pct": 94.3,
           "cloroPct": 100,
@@ -2962,20 +2966,25 @@
           "cloroPct": 100,
           "latencyS": 7.9,
           "cloroLatencyS": 11.3
+        },
+        {
+          "pct": 100,
+          "cloroPct": 100,
+          "latencyS": 10.4,
+          "cloroLatencyS": 11.9
         }
       ]
     },
     {
       "engine": "BING",
       "provider": "searchapi",
-      "attempts": 6567,
+      "attempts": 6986,
       "successRatePct": 100,
-      "cloroAttempts": 6568,
+      "cloroAttempts": 6987,
       "cloroSuccessRatePct": 98.9,
-      "latencyS": 3.7,
-      "cloroLatencyS": 5.4,
+      "latencyS": 4.4,
+      "cloroLatencyS": 5.3,
       "daily": [
-        null,
         null,
         null,
         null,
@@ -3084,6 +3093,12 @@
           "cloroPct": 94.3,
           "latencyS": 2.4,
           "cloroLatencyS": 4.4
+        },
+        {
+          "pct": 100,
+          "cloroPct": 100,
+          "latencyS": 14.7,
+          "cloroLatencyS": 4.3
         }
       ]
     },
@@ -3091,18 +3106,12 @@
       "engine": "BING_AIMODE",
       "provider": "searchapi",
       "attempts": 12572,
-      "successRatePct": 96.6,
+      "successRatePct": 96.7,
       "cloroAttempts": 12572,
-      "cloroSuccessRatePct": 98.7,
-      "latencyS": 22.9,
-      "cloroLatencyS": 32,
+      "cloroSuccessRatePct": 98.6,
+      "latencyS": 23.1,
+      "cloroLatencyS": 31.8,
       "daily": [
-        {
-          "pct": 95.2,
-          "cloroPct": 100,
-          "latencyS": 19.9,
-          "cloroLatencyS": 27.8
-        },
         {
           "pct": 91.9,
           "cloroPct": 96.7,
@@ -3276,6 +3285,12 @@
           "cloroPct": 86.9,
           "latencyS": 17.1,
           "cloroLatencyS": 29.8
+        },
+        {
+          "pct": 98.8,
+          "cloroPct": 99.3,
+          "latencyS": 28.4,
+          "cloroLatencyS": 20.7
         }
       ]
     },
@@ -3286,15 +3301,9 @@
       "successRatePct": 100,
       "cloroAttempts": 12569,
       "cloroSuccessRatePct": 99.7,
-      "latencyS": 17.5,
-      "cloroLatencyS": 43.8,
+      "latencyS": 17.8,
+      "cloroLatencyS": 43.3,
       "daily": [
-        {
-          "pct": 100,
-          "cloroPct": 99,
-          "latencyS": 16.7,
-          "cloroLatencyS": 52.3
-        },
         {
           "pct": 100,
           "cloroPct": 99.3,
@@ -3468,6 +3477,12 @@
           "cloroPct": 100,
           "latencyS": 16.8,
           "cloroLatencyS": 38.1
+        },
+        {
+          "pct": 100,
+          "cloroPct": 100,
+          "latencyS": 25.4,
+          "cloroLatencyS": 36.3
         }
       ]
     },
@@ -3475,18 +3490,12 @@
       "engine": "GEMINI",
       "provider": "searchapi",
       "attempts": 12575,
-      "successRatePct": 99.4,
+      "successRatePct": 99.3,
       "cloroAttempts": 12575,
       "cloroSuccessRatePct": 99,
-      "latencyS": 13.4,
-      "cloroLatencyS": 41.5,
+      "latencyS": 14,
+      "cloroLatencyS": 41.4,
       "daily": [
-        {
-          "pct": 100,
-          "cloroPct": 100,
-          "latencyS": 11,
-          "cloroLatencyS": 22.9
-        },
         {
           "pct": 100,
           "cloroPct": 100,
@@ -3660,6 +3669,12 @@
           "cloroPct": 93.8,
           "latencyS": 11.8,
           "cloroLatencyS": 36
+        },
+        {
+          "pct": 96.4,
+          "cloroPct": 100,
+          "latencyS": 30.2,
+          "cloroLatencyS": 20.9
         }
       ]
     },
@@ -3670,15 +3685,9 @@
       "successRatePct": 100,
       "cloroAttempts": 3000,
       "cloroSuccessRatePct": 99.9,
-      "latencyS": 3.8,
+      "latencyS": 3.9,
       "cloroLatencyS": 5.2,
       "daily": [
-        {
-          "pct": 100,
-          "cloroPct": 100,
-          "latencyS": 3.7,
-          "cloroLatencyS": 3.7
-        },
         {
           "pct": 100,
           "cloroPct": 100,
@@ -3852,6 +3861,12 @@
           "cloroPct": 100,
           "latencyS": 3.8,
           "cloroLatencyS": 3.9
+        },
+        {
+          "pct": 100,
+          "cloroPct": 100,
+          "latencyS": 6,
+          "cloroLatencyS": 4.5
         }
       ]
     }
@@ -3860,170 +3875,170 @@
     {
       "metric": "has_aioverview",
       "provider": "cloro",
-      "pct": 85.4,
-      "n": 12656
+      "pct": 85.8,
+      "n": 12673
     },
     {
       "metric": "has_aioverview",
       "provider": "serpapi",
-      "pct": 85.8,
-      "n": 12652
+      "pct": 86,
+      "n": 12669
     },
     {
       "metric": "has_aioverview_ads",
       "provider": "cloro",
       "pct": 0,
-      "n": 12656
+      "n": 12673
     },
     {
       "metric": "has_aioverview_sources",
       "provider": "cloro",
-      "pct": 70.4,
-      "n": 12656
+      "pct": 70.6,
+      "n": 12673
     },
     {
       "metric": "has_aioverview_sources",
       "provider": "serpapi",
       "pct": 72.7,
-      "n": 12652
+      "n": 12669
     },
     {
       "metric": "has_aioverview_videos",
       "provider": "cloro",
-      "pct": 31.2,
-      "n": 12656
+      "pct": 31.5,
+      "n": 12673
     },
     {
       "metric": "has_aioverview_videos",
       "provider": "serpapi",
       "pct": 0,
-      "n": 12652
+      "n": 12669
     },
     {
       "metric": "has_citation_pills",
       "provider": "cloro",
-      "pct": 65.6,
-      "n": 12656
+      "pct": 65.8,
+      "n": 12673
     },
     {
       "metric": "has_citation_pills",
       "provider": "serpapi",
       "pct": 72.5,
-      "n": 12652
+      "n": 12669
     },
     {
       "metric": "has_knowledge_graph",
       "provider": "cloro",
       "pct": 2.1,
-      "n": 12656
+      "n": 12673
     },
     {
       "metric": "has_knowledge_graph",
       "provider": "serpapi",
-      "pct": 8.9,
-      "n": 12652
+      "pct": 9,
+      "n": 12669
     },
     {
       "metric": "has_local_results",
       "provider": "cloro",
-      "pct": 8.8,
-      "n": 12656
+      "pct": 8.9,
+      "n": 12673
     },
     {
       "metric": "has_local_results",
       "provider": "serpapi",
-      "pct": 9.3,
-      "n": 12652
+      "pct": 9.4,
+      "n": 12669
     },
     {
       "metric": "has_organic_results",
       "provider": "cloro",
       "pct": 98.5,
-      "n": 12656
+      "n": 12673
     },
     {
       "metric": "has_organic_results",
       "provider": "serpapi",
-      "pct": 88.8,
-      "n": 12652
+      "pct": 89,
+      "n": 12669
     },
     {
       "metric": "has_people_also_ask",
       "provider": "cloro",
-      "pct": 87.3,
-      "n": 12656
+      "pct": 87.5,
+      "n": 12673
     },
     {
       "metric": "has_people_also_ask",
       "provider": "serpapi",
-      "pct": 76.7,
-      "n": 12652
+      "pct": 77.2,
+      "n": 12669
     },
     {
       "metric": "has_people_are_saying",
       "provider": "cloro",
       "pct": 0.4,
-      "n": 12656
+      "n": 12673
     },
     {
       "metric": "has_people_are_saying",
       "provider": "serpapi",
       "pct": 0.4,
-      "n": 12652
+      "n": 12669
     },
     {
       "metric": "has_related_links",
       "provider": "cloro",
       "pct": 2.7,
-      "n": 12656
+      "n": 12673
     },
     {
       "metric": "has_related_searches",
       "provider": "cloro",
-      "pct": 61.1,
-      "n": 12656
+      "pct": 60.7,
+      "n": 12673
     },
     {
       "metric": "has_related_searches",
       "provider": "serpapi",
-      "pct": 53.7,
-      "n": 12652
+      "pct": 54.5,
+      "n": 12669
     },
     {
       "metric": "has_shopping_cards",
       "provider": "cloro",
       "pct": 4.8,
-      "n": 12656
+      "n": 12673
     },
     {
       "metric": "has_shopping_cards",
       "provider": "serpapi",
       "pct": 4.4,
-      "n": 12652
+      "n": 12669
     },
     {
       "metric": "has_sponsored_ads",
       "provider": "cloro",
-      "pct": 0.7,
-      "n": 12656
+      "pct": 0.6,
+      "n": 12673
     },
     {
       "metric": "has_sponsored_ads",
       "provider": "serpapi",
-      "pct": 1.7,
-      "n": 12652
+      "pct": 1.4,
+      "n": 12669
     },
     {
       "metric": "success_rate",
       "provider": "cloro",
       "pct": 98.5,
-      "n": 12656
+      "n": 12673
     },
     {
       "metric": "success_rate",
       "provider": "serpapi",
-      "pct": 88.8,
-      "n": 12652
+      "pct": 89,
+      "n": 12669
     }
   ],
   "googleTier": [
@@ -9446,6 +9461,149 @@
       "directLinks": 3739,
       "redirectLinks": 0,
       "latencyMsSum": 673185,
+      "latencyN": 432
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "cloro",
+      "device": "android",
+      "reads": 432,
+      "full": 410,
+      "degraded": 3,
+      "failed": 0,
+      "directLinks": 3626,
+      "redirectLinks": 141,
+      "latencyMsSum": 2314796,
+      "latencyN": 432
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "cloro",
+      "device": "desktop",
+      "reads": 432,
+      "full": 402,
+      "degraded": 4,
+      "failed": 0,
+      "directLinks": 3633,
+      "redirectLinks": 0,
+      "latencyMsSum": 1871848,
+      "latencyN": 432
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "cloro",
+      "device": "ios",
+      "reads": 432,
+      "full": 418,
+      "degraded": 1,
+      "failed": 0,
+      "directLinks": 3655,
+      "redirectLinks": 111,
+      "latencyMsSum": 1885313,
+      "latencyN": 432
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "dataforseo",
+      "device": "android",
+      "reads": 432,
+      "full": 82,
+      "degraded": 342,
+      "failed": 1,
+      "directLinks": 0,
+      "redirectLinks": 3688,
+      "latencyMsSum": 5215094,
+      "latencyN": 431
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "dataforseo",
+      "device": "desktop",
+      "reads": 432,
+      "full": 48,
+      "degraded": 378,
+      "failed": 2,
+      "directLinks": 0,
+      "redirectLinks": 3633,
+      "latencyMsSum": 6600028,
+      "latencyN": 430
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "dataforseo",
+      "device": "ios",
+      "reads": 432,
+      "full": 112,
+      "degraded": 309,
+      "failed": 2,
+      "directLinks": 0,
+      "redirectLinks": 3700,
+      "latencyMsSum": 6391637,
+      "latencyN": 430
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "oxylabs",
+      "device": "android",
+      "reads": 432,
+      "full": 328,
+      "degraded": 7,
+      "failed": 17,
+      "directLinks": 3591,
+      "redirectLinks": 18,
+      "latencyMsSum": 22961408,
+      "latencyN": 415
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "oxylabs",
+      "device": "desktop",
+      "reads": 432,
+      "full": 397,
+      "degraded": 1,
+      "failed": 18,
+      "directLinks": 3407,
+      "redirectLinks": 42,
+      "latencyMsSum": 22361713,
+      "latencyN": 414
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "oxylabs",
+      "device": "ios",
+      "reads": 432,
+      "full": 352,
+      "degraded": 5,
+      "failed": 13,
+      "directLinks": 3598,
+      "redirectLinks": 50,
+      "latencyMsSum": 23530699,
+      "latencyN": 419
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "serpapi",
+      "device": "desktop",
+      "reads": 432,
+      "full": 337,
+      "degraded": 43,
+      "failed": 0,
+      "directLinks": 3626,
+      "redirectLinks": 0,
+      "latencyMsSum": 719087,
+      "latencyN": 432
+    },
+    {
+      "day": "2026-12-08",
+      "provider": "serpapi",
+      "device": "ios",
+      "reads": 432,
+      "full": 203,
+      "degraded": 183,
+      "failed": 0,
+      "directLinks": 3744,
+      "redirectLinks": 0,
+      "latencyMsSum": 705513,
       "latencyN": 432
     }
   ]
