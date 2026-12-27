@@ -3,16 +3,16 @@
 A daily benchmark of SERP APIs and LLM scraping APIs: the success rate and response time of [cloro](https://cloro.dev/), Bright Data, Oxylabs, DataForSEO, SerpApi and SearchApi on the same prompts, over the last 30 days. It covers ChatGPT, Gemini, Google AI Mode, Bing AI Mode and Google Search. Bing AI Mode and SearchApi joined in November 2026, so their cells fill in once a pair has 1,000 attempts in the window. The tables refresh every day from [`data/benchmark.json`](data/benchmark.json).
 
 <!-- BEGIN window -->
-Window: 2026-11-26 to 2026-12-25 (30 days). Generated 2026-12-26.
+Window: 2026-11-27 to 2026-12-26 (30 days). Generated 2026-12-27.
 <!-- END window -->
 
 ## Which API is the most reliable on each engine?
 
 <!-- BEGIN leaders -->
 - **ChatGPT:** highest success rate SearchApi (100.0%), fastest SearchApi (18.4 s).
-- **Gemini:** highest success rate cloro (99.2%), fastest SearchApi (14.9 s).
-- **Google AI Mode:** highest success rate SearchApi (100.0%), fastest SerpApi (5.4 s).
-- **Bing AI Mode:** highest success rate SearchApi (99.3%), fastest SearchApi (20.9 s).
+- **Gemini:** highest success rate cloro (99.2%), fastest SearchApi (14.8 s).
+- **Google AI Mode:** highest success rate SearchApi (100.0%), fastest SerpApi (5.3 s).
+- **Bing AI Mode:** highest success rate SearchApi (99.3%), fastest SearchApi (20.7 s).
 - **Google Search:** highest success rate SerpApi (100.0%), fastest SerpApi (1.7 s).
 <!-- END leaders -->
 
@@ -23,10 +23,10 @@ Share of requests that returned a result, on the same full-sentence prompts for 
 <!-- BEGIN success -->
 | Engine | cloro | Bright Data | Oxylabs | DataForSEO | SerpApi | SearchApi |
 |---|---|---|---|---|---|---|
-| ChatGPT | 99.3% | 83.4% | 98.2% | 96.6% | – | 100.0% |
-| Gemini | 99.2% | 86.3% | 98.7% | 93.7% | – | 99.1% |
-| Google AI Mode | 99.5% | 85.5% | 97.5% | 97.2% | 98.2% | 100.0% |
-| Bing AI Mode | 99.0% | – | – | – | – | 99.3% |
+| ChatGPT | 99.3% | 83.5% | 98.2% | 96.6% | – | 100.0% |
+| Gemini | 99.2% | 86.5% | 98.7% | 93.8% | – | 99.0% |
+| Google AI Mode | 99.5% | 85.8% | 97.5% | 97.2% | 98.2% | 100.0% |
+| Bing AI Mode | 98.9% | – | – | – | – | 99.3% |
 <!-- END success -->
 
 ## How do the APIs compare on latency?
@@ -36,10 +36,10 @@ Mean seconds from request to result, over the successful calls. "n/a" means the 
 <!-- BEGIN latency -->
 | Engine | cloro | Bright Data | Oxylabs | DataForSEO | SerpApi | SearchApi |
 |---|---|---|---|---|---|---|
-| ChatGPT | 40.3 s | 118.9 s | 73.8 s | 23.9 s | – | 18.4 s |
-| Gemini | 28.0 s | 128.4 s | 31.5 s | 26.0 s | – | 14.9 s |
-| Google AI Mode | 12.9 s | 84.1 s | 25.2 s | 17.3 s | 5.4 s | 9.1 s |
-| Bing AI Mode | 25.2 s | – | – | – | – | 20.9 s |
+| ChatGPT | 40.3 s | 121.6 s | 73.9 s | 23.9 s | – | 18.4 s |
+| Gemini | 26.7 s | 129.1 s | 31.7 s | 25.8 s | – | 14.8 s |
+| Google AI Mode | 12.9 s | 84.5 s | 24.8 s | 17.7 s | 5.3 s | 9.1 s |
+| Bing AI Mode | 24.9 s | – | – | – | – | 20.7 s |
 <!-- END latency -->
 
 ## What success rate should you expect from a Google scraping API?
@@ -60,18 +60,18 @@ Share of full-sentence questions sent to Google Search on which each API returne
 <!-- BEGIN features -->
 | Block | cloro | SerpApi |
 |---|---|---|
-| Returned a result | 88.4% | 92.7% |
-| Organic results | 88.3% | 92.7% |
-| People Also Ask | 79.2% | 84.9% |
-| AI Overview | 81.9% | 89.9% |
-| AI Overview sources | 64.7% | 72.8% |
-| AI Overview citation pills | 59.5% | 72.5% |
-| Related searches | 56.8% | 69.4% |
-| Local results | 7.9% | 10.3% |
+| Returned a result | 88.5% | 93.2% |
+| Organic results | 88.3% | 93.2% |
+| People Also Ask | 79.4% | 85.6% |
+| AI Overview | 82.2% | 90.4% |
+| AI Overview sources | 64.9% | 73.1% |
+| AI Overview citation pills | 59.6% | 72.8% |
+| Related searches | 57.4% | 70.0% |
+| Local results | 7.9% | 10.4% |
 | Shopping cards | 4.6% | 3.5% |
-| Knowledge graph | 2.2% | 9.7% |
+| Knowledge graph | 2.2% | 9.8% |
 
-Share of 12,685 cloro and 12,682 SerpApi responses that contain each block.
+Share of 12,656 cloro and 12,654 SerpApi responses that contain each block.
 <!-- END features -->
 
 ## How the benchmark works
